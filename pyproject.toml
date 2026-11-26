@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epibench"
+version = "0.1.0"
+description = "PINN vs. MLP benchmark on a nested ladder of COVID-19 compartmental models"
+requires-python = ">=3.12,<3.13"
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[tool.setuptools]
+packages = ["epibench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

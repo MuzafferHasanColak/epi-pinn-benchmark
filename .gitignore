@@ -1,0 +1,16 @@
+# environment
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# generated: downloaded data and benchmark outputs (reproducible from code)
+data/cache/
+results/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
